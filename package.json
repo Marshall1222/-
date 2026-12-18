@@ -1,6 +1,6 @@
 {
   "name": "wo-yao-di-yi-ming-gan",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "description": "Mobile-first 4-player online PvP arena game",
   "main": "server.js",
